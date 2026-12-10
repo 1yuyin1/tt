@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.1.2-rc.8",
-  "tag": "v0.1.2-rc.8",
+  "version": "0.1.2-rc.9",
+  "tag": "v0.1.2-rc.9",
   "asset": {
-    "name": "dsh-ncpe-Setup-0.1.2-rc.8-x64.exe",
-    "size": 442263293,
-    "url": "https://github.com/1yuyin1/tt/releases/download/v0.1.2-rc.8/dsh-ncpe-Setup-0.1.2-rc.8-x64.exe"
+    "name": "dsh-ncpe-Setup-0.1.2-rc.9-x64.exe",
+    "size": 442260676,
+    "url": "https://github.com/1yuyin1/tt/releases/download/v0.1.2-rc.9/dsh-ncpe-Setup-0.1.2-rc.9-x64.exe"
   },
-  "sumsUrl": "https://github.com/1yuyin1/tt/releases/download/v0.1.2-rc.8/SHA256SUMS.txt",
-  "sha256": "706ec7105197b14d06ad1a15de5366212e52e083ee46b439e34086ed7bb1974a",
-  "notes": "dsh-ncpe 0.1.2-rc.8",
-  "updatedAt": "2026-12-09T11:41:00.070Z"
+  "sumsUrl": "https://github.com/1yuyin1/tt/releases/download/v0.1.2-rc.9/SHA256SUMS.txt",
+  "sha256": "679418cdbc52b831c7e5370090ad631fe76f114f764ffc72b863b92b19b3a2a0",
+  "notes": "dsh-ncpe 0.1.2-rc.9",
+  "updatedAt": "2026-12-10T02:06:47.661Z"
 }
